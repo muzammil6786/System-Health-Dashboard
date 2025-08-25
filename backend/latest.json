@@ -1,0 +1,19 @@
+{
+    "windows": [
+        "Windows 10 24H2",
+        "Windows 11 23H2",
+        "Windows 12 25H2",
+        "Windows 13 62H2"
+    ],
+    "macos": [
+        "macOS 12",
+        "macOS 13",
+        "macOS 14"
+    ],
+    "linux": [
+        "Ubuntu 24.04",
+        "Ubuntu 22.04",
+        "Debian 12",
+        "RHEL 9"
+    ]
+}

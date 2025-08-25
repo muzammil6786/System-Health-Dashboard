@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>System Health Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>System Health Dashboard</h1>
+        <div class="filters">
+            <input id="q-os" placeholder="Filter by OS " />
+            <label><input type="checkbox" id="q-issues" /> Issues only</label>
+            <label><input type="checkbox" id="q-outdated" /> Outdated OS only</label>
+            <label>
+                Encrypted:
+                <select id="q-encrypted">
+                    <option value="">None</option>
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </label>
+            <button id="btn-refresh">Refresh</button>
+            <button id="btn-export">Export CSV</button>
+        </div>
+    </header>
+
+    <main>
+        <table id="machines">
+            <thead>
+                <tr>
+                    <th>Machine ID</th>
+                    <th>OS</th>
+                    <th>Disk Encryption</th>
+                    <th>OS Version</th>
+                    <th>Antivirus</th>
+                    <th>Sleep (min)</th>
+                    <th>Issues</th>
+                    <th>Last Check-in</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <div id="pagination" class="pagination"></div>
+    </main>
+
+    <footer>
+        <small>Auto-refreshes every 90s</small>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
